@@ -21,7 +21,7 @@ Bouw onderstaande schakeling met weerstand R1, LED en een gloeilamp (figuur 1). 
 Teken de volt- en ampèremeters met de juiste symbolen in figuur 1.
 
  
-```{figure} ../figuren/Figuur1.jpg
+```{figure} ../figuren/Afbeelding1.jpg
  :width: 100% 
  :label: some_label_5 
  
@@ -69,7 +69,7 @@ Stel nu vooraf de spanningsbron in op 3,0 Volt (= meet de spanning of de spannin
 ………………………………………………………………………………………………………………………………………………………
 
 
-```{figure} ../figuren/Figuur2.jpg
+```{figure} ../figuren/Afbeelding2.jpg
  :width: 100% 
  :label: some_label_5 
  
